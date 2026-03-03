@@ -1,2 +1,2 @@
-# App 10 State Hoisting
-- Proves amb State Hoisting
+# App 11 Card
+- Proves amb Card
